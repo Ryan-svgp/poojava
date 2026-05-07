@@ -2,9 +2,9 @@ package getter_setter_construtor;
 
 public class Caneta01 {
     static void main(String[] args) {
-        Caneta c1 = new Caneta("Faber","Azul",0.5f);
+        Caneta c1 = new Caneta("Faber",0.5f,"Vermelho", true);
         c1.status();
-        Caneta c2 = new Caneta("Bic","Vermelho",1.0f);
+        Caneta c2 = new Caneta("Bic",1.0f,"Azul", false);
         c2.status();
 
        /*// c1.setModelo("BicRoyal");//ou
